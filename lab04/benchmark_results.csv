@@ -1,0 +1,146 @@
+dataset,n,algorithm,median_sec
+random_wide,1000,merge_sort,0.0008577910002713907
+random_wide,1000,radix_sort_lsd,0.000659291000374651
+random_wide,1000,heap_sort,0.0006705000000692962
+random_wide,1000,quick_sort (ЛР 3),0.00840874999994412
+random_wide,1000,sorted() (эталон),2.524999990782817e-05
+random_small,1000,merge_sort,0.0008356250000360887
+random_small,1000,counting_sort,4.29590004387137e-05
+random_small,1000,radix_sort_lsd,0.00021374999960244168
+random_small,1000,heap_sort,0.0006758750000699365
+random_small,1000,quick_sort (ЛР 3),0.0075869580000471615
+random_small,1000,sorted() (эталон),2.5583000024198554e-05
+sorted,1000,merge_sort,0.000582541999847308
+sorted,1000,counting_sort,7.495799991374952e-05
+sorted,1000,radix_sort_lsd,0.00022050000006856862
+sorted,1000,heap_sort,0.0007154590002755867
+sorted,1000,quick_sort (ЛР 3),0.008490665999943303
+sorted,1000,sorted() (эталон),1.9169997358403634e-06
+reversed,1000,merge_sort,0.0005842909999955737
+reversed,1000,counting_sort,7.570800016765133e-05
+reversed,1000,radix_sort_lsd,0.00028045899989592726
+reversed,1000,heap_sort,0.0006161249998513085
+reversed,1000,quick_sort (ЛР 3),0.008379750000131025
+reversed,1000,sorted() (эталон),2.042000232904684e-06
+almost_sorted,1000,merge_sort,0.0006714169999213482
+almost_sorted,1000,counting_sort,7.562500013591489e-05
+almost_sorted,1000,radix_sort_lsd,0.0002173749999201391
+almost_sorted,1000,heap_sort,0.0007114579998415138
+almost_sorted,1000,quick_sort (ЛР 3),0.008367834000182484
+almost_sorted,1000,sorted() (эталон),7.749999895168003e-06
+random_wide,3000,merge_sort,0.002885500000047614
+random_wide,3000,radix_sort_lsd,0.002040625000063301
+random_wide,3000,heap_sort,0.002477707999787526
+random_wide,3000,quick_sort (ЛР 3),0.025385624999671563
+random_wide,3000,sorted() (эталон),8.895900009520119e-05
+random_small,3000,merge_sort,0.00290920899988123
+random_small,3000,counting_sort,0.00012804200014215894
+random_small,3000,radix_sort_lsd,0.0006211249997249979
+random_small,3000,heap_sort,0.002382583999860799
+random_small,3000,quick_sort (ЛР 3),0.022700167000039073
+random_small,3000,sorted() (эталон),8.38329997350229e-05
+sorted,3000,merge_sort,0.0019416670002101455
+sorted,3000,counting_sort,0.0002233340001112083
+sorted,3000,radix_sort_lsd,0.000867707999987033
+sorted,3000,heap_sort,0.0025971659997594543
+sorted,3000,quick_sort (ЛР 3),0.025183707999985927
+sorted,3000,sorted() (эталон),6.91700006427709e-06
+reversed,3000,merge_sort,0.0020555000000967993
+reversed,3000,counting_sort,0.00022237500024857582
+reversed,3000,radix_sort_lsd,0.0008569579999857524
+reversed,3000,heap_sort,0.0021628749996125407
+reversed,3000,quick_sort (ЛР 3),0.025440249999974185
+reversed,3000,sorted() (эталон),6.540999947901582e-06
+almost_sorted,3000,merge_sort,0.002399999999852298
+almost_sorted,3000,counting_sort,0.00023704199975327356
+almost_sorted,3000,radix_sort_lsd,0.0009033749997797713
+almost_sorted,3000,heap_sort,0.002521584000078292
+almost_sorted,3000,quick_sort (ЛР 3),0.025312207999832026
+almost_sorted,3000,sorted() (эталон),1.966700028788182e-05
+random_wide,10000,merge_sort,0.01165554199997132
+random_wide,10000,radix_sort_lsd,0.007377709000138566
+random_wide,10000,heap_sort,0.009715833999962342
+random_wide,10000,quick_sort (ЛР 3),0.08537049999995361
+random_wide,10000,sorted() (эталон),0.0005093750000924047
+random_small,10000,merge_sort,0.011288207999768929
+random_small,10000,counting_sort,0.00044820899984188145
+random_small,10000,radix_sort_lsd,0.00215054099999179
+random_small,10000,heap_sort,0.00957070799995563
+random_small,10000,quick_sort (ЛР 3),0.07484012499980963
+random_small,10000,sorted() (эталон),0.0003792499996961851
+sorted,10000,merge_sort,0.007346916000187775
+sorted,10000,counting_sort,0.0008234169999923324
+sorted,10000,radix_sort_lsd,0.0030960839999352174
+sorted,10000,heap_sort,0.010069499999644904
+sorted,10000,quick_sort (ЛР 3),0.08453270900008647
+sorted,10000,sorted() (эталон),2.8166999982204288e-05
+reversed,10000,merge_sort,0.007542166999883193
+reversed,10000,counting_sort,0.0007853330002944858
+reversed,10000,radix_sort_lsd,0.0037758329999633133
+reversed,10000,heap_sort,0.008957750000263331
+reversed,10000,quick_sort (ЛР 3),0.08431645800010301
+reversed,10000,sorted() (эталон),2.9042000278423075e-05
+almost_sorted,10000,merge_sort,0.009373374999995576
+almost_sorted,10000,counting_sort,0.0007971250001901353
+almost_sorted,10000,radix_sort_lsd,0.003119666999737092
+almost_sorted,10000,heap_sort,0.010098457999902166
+almost_sorted,10000,quick_sort (ЛР 3),0.08481908300018404
+almost_sorted,10000,sorted() (эталон),8.549999984097667e-05
+random_wide,30000,merge_sort,0.03842979099999866
+random_wide,30000,radix_sort_lsd,0.02248829200016189
+random_wide,30000,heap_sort,0.0335807090000344
+random_wide,30000,quick_sort (ЛР 3),0.25923516700004257
+random_wide,30000,sorted() (эталон),0.0021348750001379813
+random_small,30000,merge_sort,0.03681987499976458
+random_small,30000,counting_sort,0.001299999999901047
+random_small,30000,radix_sort_lsd,0.006559041999935289
+random_small,30000,heap_sort,0.03214841599992724
+random_small,30000,quick_sort (ЛР 3),0.23393633400019098
+random_small,30000,sorted() (эталон),0.0014732499998899584
+sorted,30000,merge_sort,0.023647750000236556
+sorted,30000,counting_sort,0.0024686250003469468
+sorted,30000,radix_sort_lsd,0.012088375000075757
+sorted,30000,heap_sort,0.03373770799998965
+sorted,30000,quick_sort (ЛР 3),0.25890520799976
+sorted,30000,sorted() (эталон),8.549999984097667e-05
+reversed,30000,merge_sort,0.02408354099998178
+reversed,30000,counting_sort,0.0023809170002095925
+reversed,30000,radix_sort_lsd,0.011886791000051744
+reversed,30000,heap_sort,0.030684167000345042
+reversed,30000,quick_sort (ЛР 3),0.26141433300017525
+reversed,30000,sorted() (эталон),9.841700011747889e-05
+almost_sorted,30000,merge_sort,0.031689708000158134
+almost_sorted,30000,counting_sort,0.0024737079997976252
+almost_sorted,30000,radix_sort_lsd,0.011801374999777181
+almost_sorted,30000,heap_sort,0.03378545800023858
+almost_sorted,30000,quick_sort (ЛР 3),0.2651567910002086
+almost_sorted,30000,sorted() (эталон),0.0003072079998673871
+random_wide,100000,merge_sort,0.14308483300010266
+random_wide,100000,radix_sort_lsd,0.0761177500003214
+random_wide,100000,heap_sort,0.1270379999996294
+random_wide,100000,quick_sort (ЛР 3),0.8936039579998578
+random_wide,100000,sorted() (эталон),0.00812841600009051
+random_small,100000,merge_sort,0.13694725000004837
+random_small,100000,counting_sort,0.00479741599974659
+random_small,100000,radix_sort_lsd,0.02223883399983606
+random_small,100000,heap_sort,0.12114437499985797
+random_small,100000,quick_sort (ЛР 3),0.78080137500001
+random_small,100000,sorted() (эталон),0.005076584000107687
+sorted,100000,merge_sort,0.08576949999996941
+sorted,100000,counting_sort,0.00813349999998536
+sorted,100000,radix_sort_lsd,0.041224625000268134
+sorted,100000,heap_sort,0.12614933299983022
+sorted,100000,quick_sort (ЛР 3),0.8851312909996523
+sorted,100000,sorted() (эталон),0.00029766699981337297
+reversed,100000,merge_sort,0.0884707499999422
+reversed,100000,counting_sort,0.008081958000275336
+reversed,100000,radix_sort_lsd,0.04645708399993964
+reversed,100000,heap_sort,0.11561470800006646
+reversed,100000,quick_sort (ЛР 3),0.8907745409997005
+reversed,100000,sorted() (эталон),0.0003276249999544234
+almost_sorted,100000,merge_sort,0.11945479199994224
+almost_sorted,100000,counting_sort,0.008107209000172588
+almost_sorted,100000,radix_sort_lsd,0.03959770800020124
+almost_sorted,100000,heap_sort,0.1265877079999882
+almost_sorted,100000,quick_sort (ЛР 3),0.8901724590000413
+almost_sorted,100000,sorted() (эталон),0.001126166000176454
