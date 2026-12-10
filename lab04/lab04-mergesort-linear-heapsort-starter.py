@@ -36,7 +36,7 @@ def merge(left: list, right: list, key) -> list:
     result.extend(right[j:])
     return result
 
-def merge_sort(a: list, key=lambda x: x) -> list:
+def merge_sort(a: list, key=lambda x: x) -> list: #сортировка слияниями
     if len(a) <= 1:
         return list(a)
     mid = len(a) // 2
@@ -44,7 +44,7 @@ def merge_sort(a: list, key=lambda x: x) -> list:
     right = merge_sort(a[mid:], key=key)
     return merge(left, right, key)
 
-def counting_sort(a: list[int], key_max: int) -> list[int]:
+def counting_sort(a: list[int], key_max: int) -> list[int]: #сортировка подсчётом
     if not a:
         return []
     k = key_max + 1
@@ -59,7 +59,7 @@ def counting_sort(a: list[int], key_max: int) -> list[int]:
         out[counts[x]] = x
     return out
 
-def radix_sort_lsd(a: list[int]) -> list[int]:
+def radix_sort_lsd(a: list[int]) -> list[int]: #сортировка по разряду
     if not a:
         return []
     result = list(a)
@@ -95,7 +95,7 @@ def sift_down(a: list[int], i: int, n: int) -> None:
         a[i], a[largest] = a[largest], a[i]
         i = largest
 
-def heap_sort(a: list[int]) -> None:
+def heap_sort(a: list[int]) -> None: #сортировка через дерево
     n = len(a)
     for i in range(n // 2 - 1, -1, -1):
         sift_down(a, i, n)
@@ -103,7 +103,7 @@ def heap_sort(a: list[int]) -> None:
         a[0], a[end] = a[end], a[0]
         sift_down(a, 0, end)
 
-def quick_sort(a: list[int]) -> list[int]:
+def quick_sort(a: list[int]) -> list[int]: #быстрая сортировка (была в 3 лабе)
     buf = list(a)
     _qs(buf, 0, len(buf) - 1)
     return buf
